@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ポモドーロタイマー</title>
+</head>
+<body>
+    <div class="container">
+        <!-- タイトルバー -->
+        <header class="header">
+            <h1>ポモドーロタイマー</h1>
+        </header>
+        
+        <!-- ステータス表示 -->
+        <div class="status-label" id="statusLabel">待機中</div>
+        
+        <!-- タイマー表示 -->
+        <div class="timer-display">
+            <div class="time-display" id="timeDisplay">25:00</div>
+        </div>
+        
+        <!-- ボタングループ -->
+        <div class="button-group">
+            <button id="startBtn" class="btn btn-primary">開始</button>
+            <button id="resetBtn" class="btn btn-outline">リセット</button>
+        </div>
+        
+        <!-- 統計セクション -->
+        <div class="stats-section">
+            <h2>今日の進捗</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <label class="stat-label">完了</label>
+                    <div class="stat-value" id="completedCount">0</div>
+                </div>
+                <div class="stat-card">
+                    <label class="stat-label">集中時間</label>
+                    <div class="stat-value" id="focusTime">0h 0m 0s</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
